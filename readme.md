@@ -2,6 +2,8 @@
 
 Just NSIS based automatic updater for [Chromium-for-windows-7-REWORK](https://github.com/e3kskoy7wqk/Chromium-for-windows-7-REWORK) just like how Google Chrome updater via GitHub api fetch.
 
+There's experimental [Firefox-for-windows-7](https://github.com/e3kskoy7wqk/Firefox-for-windows-7) auto updater too.
+
 ## Plugins
 
 - [nsExec](https://nsis.sourceforge.io/NsExec_plug-in) (Silent process spawning)
@@ -23,6 +25,9 @@ updater.exe /S
 
 # Update with beta channel
 updater.exe /channel=beta
+
+# Firefox alpha channel
+firefox_updater.exe /channel=alpha
 
 # Force install (will uninstall current)
 updater.exe /force
